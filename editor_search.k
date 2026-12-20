@@ -1,7 +1,7 @@
 namespace editor_search;
 
 import std;
-import .internal.core;
+import .internal.editor_search_core;
 
 struct ReplaceResult {
     ok:      bool     = false,
@@ -26,7 +26,7 @@ fn replace_all(src: const u8[:], needle: const u8[:], repl: const u8[:]) -> Repl
     var cnt: i64     = 0;
     var i:   i64     = 0;
     while i < src.len {
-        if core::matches_at(src, i, needle) {
+        if editor_search_core::matches_at(src, i, needle) {
             buf.append(repl);
             cnt += 1;
             i += needle.len;

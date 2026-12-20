@@ -1,6 +1,6 @@
 package {
     name = "editor_search"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1274 K 文档查找替换 (用户界面 / 文本编辑器)"
