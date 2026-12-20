@@ -11,5 +11,9 @@ fn main() {
 
     let miss = editor_search::replace_all("hello", "zz", "yy");
     assert(miss.ok && miss.count == 0 && miss.output[..] == "hello");
+    assert(editor_search::search_diagnostic(0) == "ok");
+    assert(editor_search::search_diagnostic(1) == "empty_search_needle");
+    assert(editor_search::search_diagnostic(2) == "replace_output_overflow");
+    assert(editor_search::search_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
