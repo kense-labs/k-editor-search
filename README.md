@@ -1,6 +1,6 @@
 # k-editor-search
 
-K1274 · 文档查找替换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1274 · 文档查找替换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 文档无重叠全量查找替换引擎，统计精确替换次数、生成替换后文本并拒绝空检索模式或输出溢出。
 
@@ -11,7 +11,7 @@ K1274 · 文档查找替换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import editor_search;`：
 
 ```sh
-k add kense-labs/k-editor-search --version "^0.1.0"
+k add kense-labs/k-editor-search --version "^0.1.1"
 k lock
 k audit
 ```
