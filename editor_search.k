@@ -11,21 +11,21 @@ struct ReplaceResult {
     output:  u8[..63] = "",
 }
 
-fn search_diagnostic(rc: i64) -> const u8[:] {
+inline fn search_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_search_needle"; }
     if rc == 2 { return "replace_output_overflow"; }
     return "unknown_error";
 }
 
-fn replace_all(src: const u8[:], needle: const u8[:], repl: const u8[:]) -> ReplaceResult {
+inline fn replace_all(src: const u8[:], needle: const u8[:], repl: const u8[:]) -> ReplaceResult {
     if needle.len == 0 {
         return ReplaceResult { ok: false, rc: 1, .. };
     }
     var buf: u8[>..] = [];
     var cnt: i64     = 0;
     var i:   i64     = 0;
-    while i < src.len {
+    while i >= 0 && i < src.len {
         if editor_search_core::matches_at(src, i, needle) {
             buf.append(repl);
             cnt += 1;
